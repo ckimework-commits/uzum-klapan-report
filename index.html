@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Приточный оконный клапан на Uzum — разбор товара и ниши</title>
+<style>  :root{
+    --paper:#f4f6f5; --surface:#ffffff; --surface-2:#fbfcfb;
+    --ink:#15181c; --muted:#5b646b; --faint:#8b939a; --line:#e3e6e5;
+    --accent:#0f766e; --accent-ink:#0a534d; --accent-soft:#d8ebe7;
+    --good:#15803d; --good-bg:#e5f2e8; --warn:#b45309; --warn-bg:#f7ecd8;
+    --bad:#b91c1c; --bad-bg:#f6e0df;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+    --wrap:860px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --paper:#0f1214; --surface:#171b1e; --surface-2:#12161a;
+      --ink:#e9edee; --muted:#9aa4ab; --faint:#6b757c; --line:#262c30;
+      --accent:#2dd4bf; --accent-ink:#7ee7d8; --accent-soft:#123a35;
+      --good:#4ade80; --good-bg:#12241a; --warn:#fbbf24; --warn-bg:#2a2110;
+      --bad:#f87171; --bad-bg:#2a1514;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#0f1214; --surface:#171b1e; --surface-2:#12161a;
+    --ink:#e9edee; --muted:#9aa4ab; --faint:#6b757c; --line:#262c30;
+    --accent:#2dd4bf; --accent-ink:#7ee7d8; --accent-soft:#123a35;
+    --good:#4ade80; --good-bg:#12241a; --warn:#fbbf24; --warn-bg:#2a2110;
+    --bad:#f87171; --bad-bg:#2a1514;
+  }
+  :root[data-theme="light"]{
+    --paper:#f4f6f5; --surface:#ffffff; --surface-2:#fbfcfb;
+    --ink:#15181c; --muted:#5b646b; --faint:#8b939a; --line:#e3e6e5;
+    --accent:#0f766e; --accent-ink:#0a534d; --accent-soft:#d8ebe7;
+    --good:#15803d; --good-bg:#e5f2e8; --warn:#b45309; --warn-bg:#f7ecd8;
+    --bad:#b91c1c; --bad-bg:#f6e0df;
+  }
+  *{box-sizing:border-box}
+  body{margin:0}
+  .doc{font-family:var(--sans);color:var(--ink);background:var(--paper);
+    line-height:1.6;-webkit-font-smoothing:antialiased;padding:0 20px 96px}
+  .col{max-width:var(--wrap);margin:0 auto}
+  .num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+
+  .masthead{border-bottom:2px solid var(--ink);padding:40px 0 18px;margin-bottom:8px}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent-ink);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  h1{font-size:34px;line-height:1.12;font-weight:700;letter-spacing:-.02em;margin:14px 0 8px;text-wrap:balance}
+  .dek{font-size:17px;color:var(--muted);max-width:62ch;margin:0}
+  .meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--faint);font-family:var(--mono)}
+
+  h2{font-size:13px;font-family:var(--mono);letter-spacing:.12em;text-transform:uppercase;
+    color:var(--accent-ink);margin:0 0 16px;padding-top:8px}
+  section{padding:36px 0;border-bottom:1px solid var(--line)}
+  h3{font-size:20px;font-weight:650;letter-spacing:-.01em;margin:0 0 6px}
+  p{margin:0 0 12px;max-width:66ch}
+  a.src{color:inherit;text-decoration:none;border-bottom:1px dotted var(--accent);
+    white-space:nowrap;transition:background .12s}
+  a.src::after{content:"\2197";font-size:.72em;vertical-align:.35em;color:var(--accent);margin-left:1px}
+  a.src:hover{background:var(--accent-soft)}
+  strong{font-weight:650}
+
+  .verdict{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--warn);
+    border-radius:12px;padding:22px 24px;display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
+  .verdict .badge{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--warn);background:var(--warn-bg);padding:5px 11px;border-radius:20px;white-space:nowrap}
+  .verdict-good{border-left-color:var(--good)}
+  .verdict-good .badge{color:var(--good);background:var(--good-bg)}
+  .verdict-warn{border-left-color:var(--warn)}
+  .verdict-warn .badge{color:var(--warn);background:var(--warn-bg)}
+  .verdict-bad{border-left-color:var(--bad)}
+  .verdict-bad .badge{color:var(--bad);background:var(--bad-bg)}
+  .verdict .vtext{flex:1;min-width:260px}
+  .verdict h3{margin:0 0 6px;font-size:19px}
+  .verdict p{margin:0;color:var(--muted);font-size:15px}
+
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  @media(max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}}
+  .kpi{background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:16px 16px 14px}
+  .kpi .lbl{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .kpi .big{font-family:var(--mono);font-size:23px;font-weight:600;letter-spacing:-.01em}
+  .kpi .sub{font-family:var(--mono);font-size:12px;color:var(--faint);margin-top:3px}
+  .kpi .sub.dn{color:var(--bad)}
+  .kpi .sub.up{color:var(--good)}
+
+  .dims{display:flex;flex-direction:column;gap:2px;margin-top:6px}
+  .dim{display:grid;grid-template-columns:14px 210px 1fr;gap:12px;align-items:start;
+    padding:11px 0;border-top:1px solid var(--line)}
+  .dim:first-child{border-top:none}
+  .sdot{width:11px;height:11px;border-radius:50%;margin-top:5px}
+  .sdot.g{background:var(--good)} .sdot.a{background:var(--warn)} .sdot.r{background:var(--bad)}
+  .dim .dname{font-weight:600;font-size:14.5px}
+  .dim .dnote{color:var(--muted);font-size:14px}
+  @media(max-width:620px){.dim{grid-template-columns:14px 1fr}.dim .dnote{grid-column:2}}
+
+  .tw{overflow-x:auto;border:1px solid var(--line);border-radius:11px;background:var(--surface)}
+  table{border-collapse:collapse;width:100%;font-size:14px;min-width:520px}
+  th,td{text-align:right;padding:11px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+  th:first-child,td:first-child{text-align:left;white-space:normal}
+  thead th{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;background:var(--surface-2)}
+  tbody tr:last-child td{border-bottom:none}
+  td.n,th.n{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  tr.lead td{background:var(--accent-soft)}
+  .rev{font-family:var(--mono);color:var(--accent-ink);font-weight:600}
+
+  .finds{display:flex;flex-direction:column;gap:14px}
+  .find{display:grid;grid-template-columns:30px 1fr;gap:14px;align-items:start}
+  .find .fn{font-family:var(--mono);font-size:15px;color:var(--accent);font-weight:600;padding-top:1px}
+  .find .ft{font-weight:650;font-size:15.5px;margin-bottom:2px}
+  .find p{margin:0;color:var(--muted);font-size:14.5px}
+
+  .pl th.n,.pl td.n{min-width:104px}
+  td.pos{color:var(--good);font-weight:600} td.neg{color:var(--bad);font-weight:600}
+  .pct{color:var(--faint);font-size:12px}
+
+  .calc{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;margin-top:6px}
+  .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  @media(max-width:640px){.calc-grid{grid-template-columns:1fr}}
+  .inputs{display:flex;flex-direction:column;gap:14px}
+  .field{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}
+  .field label{font-size:13.5px;color:var(--muted)}
+  .field .unit{font-family:var(--mono);font-size:11px;color:var(--faint)}
+  .field input{font-family:var(--mono);font-size:15px;width:112px;text-align:right;
+    padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2);color:var(--ink)}
+  .field input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+  .outs{display:flex;flex-direction:column;gap:12px;justify-content:center;
+    border-left:1px solid var(--line);padding-left:26px}
+  @media(max-width:640px){.outs{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:18px}}
+  .out{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+  .out .ol{font-size:13.5px;color:var(--muted)}
+  .out .ov{font-family:var(--mono);font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+  .out.hero .ov{font-size:27px}
+  .calc-note{font-size:12.5px;color:var(--faint);margin:16px 0 0;font-family:var(--mono);line-height:1.5}
+
+  .heat td.c{font-family:var(--mono);font-variant-numeric:tabular-nums;font-weight:600;text-align:center;color:#0c0f12}
+  .heat td.hg{background:var(--good)} .heat td.ha{background:var(--warn)} .heat td.hr{background:var(--bad)}
+  .heat th{text-align:center} .heat th:first-child,.heat td:first-child{text-align:left;color:var(--ink)}
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:12.5px;color:var(--muted);font-family:var(--mono)}
+  .legend span{display:inline-flex;align-items:center;gap:6px}
+  .legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+
+  .call{background:var(--surface-2);border:1px solid var(--line);border-radius:11px;padding:18px 20px;margin-top:16px}
+  .call .ct{font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  ul{margin:8px 0 0;padding-left:20px;color:var(--muted);font-size:14.5px}
+  li{margin-bottom:7px}
+
+  .srclist{display:flex;flex-direction:column;gap:0}
+  .srcrow{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;
+    padding:13px 0;border-top:1px solid var(--line)}
+  .srcrow:first-child{border-top:none}
+  .srcrow .sl{font-size:14.5px}
+  .srcrow .sl small{display:block;color:var(--faint);font-size:12.5px;font-family:var(--mono);margin-top:2px}
+  .srcrow a{font-family:var(--mono);font-size:12.5px;color:var(--accent-ink);text-decoration:none;
+    border:1px solid var(--line);padding:6px 12px;border-radius:20px;white-space:nowrap}
+  .srcrow a:hover{background:var(--accent-soft);border-color:var(--accent)}
+  .foot{padding-top:26px;color:var(--faint);font-size:12.5px;font-family:var(--mono);line-height:1.6}
+</style>
+</head>
+<body>
+<div class="doc"><div class="col">
+<header class="masthead">
+    <div class="kicker"><span class="dot"></span> Uzum · приточный оконный клапан · разбор товара и ниши</div>
+    <h1>Приточный оконный клапан на Uzum — стоит ли заходить</h1>
+    <p class="dek">Товар со ссылки Wildberries.uz (пассивный приточный клапан для ПВХ-окон, NovaVent MAX) — разбор его ниши на Uzum Market: ёмкость, спрос, конкуренция за задачу «свежий воздух», юнит-экономика. Плюс — куда смотреть вместо него. Данные витрины реальны; глубокая аналитика ZoomSelling помечена как «к подтверждению».</p>
+    <div class="meta"><span>Снимок: 12.07.2026 · витрина uzum.uz</span> <span>Курс: ≈ 12 000 сум / $1</span> <span>Данные: витрина (реальные) · ZoomSelling — к подтверждению</span></div>
+  </header>
+<section><div class="verdict verdict-bad">
+    <span class="badge">Вердикт · не заходить</span>
+    <div class="vtext"><h3>Нано-ниша с дефектом product-market fit. Как товар и как ниша — не заходить.</h3>
+    <p>На Uzum приточный клапан — <strong>не выделенная ниша, а один живой листинг</strong> (18 отзывов за ~19 мес) внутри вентиляторов. Ёмкость нано-уровня (≈ $0,2–0,6k/мес, оценка) — ниже гейта методологии. Хуже того, у товара структурный <strong>PMF-дефект</strong>: пассивный клапан не даёт ожидаемого притока без рабочей вытяжки, отзывы — «воздух не проходит», это генератор возвратов и смерти карточки. Задачу «проветривания» на рынке уже забрали дешёвые оконные ограничители. Экономика единицы (~21% на бумаге) не спасает — продавать нечего. Живые деньги в «Вентиляции» сидят в <strong>активных вентиляторах</strong> — это другой товар и другой бизнес.</p></div>
+  </div></section>
+<section><h2>Рынок ниши · витрина · 12.07.2026</h2>
+    <div class="kpis"><div class="kpi"><div class="lbl">Ёмкость ниши</div><div class="big">нано</div><div class="sub dn">≈ $0,2–0,6k/мес (оценка)</div></div><div class="kpi"><div class="lbl">Живых листингов</div><div class="big">≈ 1</div><div class="sub">приточный клапан</div></div><div class="kpi"><div class="lbl">Аналог на Uzum</div><div class="big">150 000</div><div class="sub">сум · ≈ $12,5</div></div><div class="kpi"><div class="lbl">Отзывы аналога</div><div class="big">18</div><div class="sub">за ~19 мес · 80+ заказов</div></div></div>
+    <p style="margin-top:18px">Товар — пассивный приточный клапан для ПВХ-окон (ABS-пластик, фильтр, шумозащита). На Wildberries это отдельная категория «Клапаны оконные». На Uzum отдельной ниши нет: единственный живой аналог (продавец LAYM) лежит внутри <a class="src" href="https://uzum.uz/ru/search?query=%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BB%D0%B0%D0%BF%D0%B0%D0%BD">«Строительство и ремонт → Вентиляция → Вытяжные вентиляторы»</a>. По ключевым метрикам ёмкости и продаж ниша — нано-уровня; deep-цифры (агрегат $ по ZoomSelling) вынесены в блок «к подтверждению».</p>
+    <div class="dims" style="margin-top:22px"><div class="dim"><span class="sdot r"></span><span class="dname">Ёмкость рынка</span><span class="dnote">нано ≈ $0,2–0,6k/мес, 1 живой SKU — ниже гейта $5–10k</span></div><div class="dim"><span class="sdot g"></span><span class="dname">Порог входа по капиталу</span><span class="dnote">клапан дешёвый и лёгкий, тест-партия копеечная — но это не спасает</span></div><div class="dim"><span class="sdot a"></span><span class="dname">Конкуренция</span><span class="dnote">прямых клапанов почти нет, но задачу «проветривания» забрал дешёвый субститут</span></div><div class="dim"><span class="sdot a"></span><span class="dname">Маржа commodity 150K</span><span class="dnote">на бумаге ~21% (чек не низкий), но возвраты по PMF съедают, а объёма нет</span></div><div class="dim"><span class="sdot r"></span><span class="dname">Маржа ядро / премиум</span><span class="dnote">нет рычага дифференциации: активный приток — уже другой товар (вентилятор)</span></div><div class="dim"><span class="sdot r"></span><span class="dname">Щель спроса</span><span class="dnote">лидер не в дефиците — он недопродаёт; дыра в PMF, а не в наличии</span></div><div class="dim"><span class="sdot a"></span><span class="dname">Сезонность</span><span class="dnote">вероятен пик тёплого/ремонтного сезона, но объём мизерный; помесячку даёт только ZoomSelling</span></div></div>
+  </section>
+<section><h2>Где на самом деле спрос</h2>
+    <h3>Задачу «свежий воздух в квартире» закрывает не клапан</h3>
+    <p>Прокси спроса — число отзывов у лидирующих карточек-решений одной задачи (реальные данные витрины Uzum). Приточный клапан — на порядок ниже дешёвых субститутов и активной вентиляции.</p>
+    <div class="tw" style="padding:8px 4px"><svg viewBox="0 0 860 270" width="100%" role="img" style="min-width:560px;display:block" xmlns="http://www.w3.org/2000/svg">
+<title>Спрос по решениям задачи «свежий воздух», прокси по числу отзывов</title>
+<text x="238" y="47" text-anchor="end" font-size="12.5" font-family="var(--sans)" fill="var(--ink)">Приточный клапан (пассивный)</text>
+<rect x="250" y="28" width="13.9" height="26" rx="3" fill="var(--bad)"/>
+<text x="272" y="47" font-size="12" font-family="var(--mono)" fill="var(--bad)">18</text>
+<text x="238" y="93" text-anchor="end" font-size="12.5" font-family="var(--sans)" fill="var(--ink)">Оконный ограничитель проветривания</text>
+<rect x="250" y="74" width="145.7" height="26" rx="3" fill="var(--accent)" opacity="0.78"/>
+<text x="404" y="93" font-size="12" font-family="var(--mono)" fill="var(--accent-ink)">188</text>
+<text x="238" y="139" text-anchor="end" font-size="12.5" font-family="var(--sans)" fill="var(--ink)">Вытяжной вентилятор в ванную</text>
+<rect x="250" y="120" width="141.8" height="26" rx="3" fill="var(--accent)" opacity="0.78"/>
+<text x="400" y="139" font-size="12" font-family="var(--mono)" fill="var(--accent-ink)">183</text>
+<text x="238" y="185" text-anchor="end" font-size="12.5" font-family="var(--sans)" fill="var(--ink)">Уплотнитель для окон ПВХ</text>
+<rect x="250" y="166" width="136.4" height="26" rx="3" fill="var(--accent)" opacity="0.78"/>
+<text x="394" y="185" font-size="12" font-family="var(--mono)" fill="var(--accent-ink)">176</text>
+<text x="238" y="231" text-anchor="end" font-size="12.5" font-family="var(--sans)" fill="var(--ink)">Москитная сетка на окно</text>
+<rect x="250" y="212" width="493.7" height="26" rx="3" fill="var(--accent)" opacity="0.78"/>
+<text x="752" y="231" font-size="12" font-family="var(--mono)" fill="var(--accent-ink)">637</text>
+</svg></div>
+    <div class="legend" style="margin-top:4px"><span><i style="background:var(--bad)"></i> целевой товар (клапан)</span><span><i style="background:var(--accent)"></i> конкурирующие решения задачи</span><span>шкала — число отзывов лидера сегмента</span></div>
+    <div class="call"><div class="ct">Как читать</div><p style="margin:0;color:var(--muted);font-size:14.5px">Отзывы — консервативный прокси продаж (обычно 10–25% заказов оставляют отзыв). Клапан с 18 отзывами против 183–188 у ограничителей и вытяжных вентиляторов означает: спрос на «свежий воздух» есть, но он утекает к более понятным и дешёвым решениям, а не к пассивному клапану.</p></div>
+  </section>
+<section><h2>Конкуренты · кто закрывает задачу</h2>
+    <p>Прямой аналог клапана — один (LAYM). Рядом — субституты и активная вентиляция, которые и собирают спрос. Выручку по каждому даёт только ZoomSelling; здесь — реальные цена и отзывы с витрины.</p>
+    <div class="tw"><table><thead><tr><th>Товар (карточка)</th><th class="n">Цена, сум</th><th class="n">Рейтинг · отзывы</th><th>Роль в нише</th></tr></thead><tbody><tr class="lead"><td><a class="src" href="https://uzum.uz/ru/product/ventilyacionnyj-pritochnyj-klapan-791272?skuId=1916464">Приточный клапан для окон ПВХ — LAYM</a></td><td class="n">150 000</td><td class="n">4.5 · 18</td><td>80+ заказов · отзывы «воздух не идёт»</td></tr><tr><td>Ограничитель открывания окна, 5 позиций</td><td class="n">39 000</td><td class="n">4.9 · 188</td><td>субститут задачи, дёшево, рой клонов</td></tr><tr><td>Ограничитель металлический (гребёнка)</td><td class="n">42 000</td><td class="n">4.9 · 78</td><td>субститут задачи</td></tr><tr><td>Вытяжной вентилятор осевой D100/120/150</td><td class="n">99 000</td><td class="n">4.9 · 183</td><td>активная вентиляция — живой спрос</td></tr><tr><td>Канальный вентилятор Airox HF, 220В</td><td class="n">299 000</td><td class="n">4.7 · 7</td><td>премиум-хвост вентиляции</td></tr><tr><td>Кухонная вытяжка Ferre 601 Tablet</td><td class="n">699 000</td><td class="n">4.7 · 841</td><td>где реально деньги в «Вентиляции»</td></tr></tbody></table></div>
+    <p style="margin-top:14px;font-size:13px;color:var(--faint)">Источник — витрина <a class="src" href="https://uzum.uz/ru/search?query=%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BB%D0%B0%D0%BF%D0%B0%D0%BD">uzum.uz</a>, снимок 12.07.2026. Столбец «Выручка/мес» намеренно не заполнен: точные продажи по карточкам даёт плагин/аналитика ZoomSelling (см. блок «К подтверждению»).</p>
+  </section>
+<section><h2>Пять находок для решения</h2><div class="finds"><div class="find"><div class="fn">01</div><div><div class="ft">Ниша не выделена и почти пуста</div><p>На Wildberries это отдельная категория «Клапаны оконные». На Uzum отдельной ниши нет — единственный живой аналог лежит внутри <a class="src" href="https://uzum.uz/ru/search?query=%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BB%D0%B0%D0%BF%D0%B0%D0%BD">«Вентиляция → Вытяжные вентиляторы»</a>. У аналога — <strong>18 отзывов за ~19 месяцев</strong> (12.2023–07.2025) и бейдж «80+ заказов». Это нано-объём.</p></div></div><div class="find"><div class="fn">02</div><div><div class="ft">Товар не проходит собственную выдачу</div><p>По самому узкому запросу <strong>«клапан приточный для окон пвх воздух»</strong> (116 результатов) в топ-25 карточек — <strong>ноль приточных клапанов</strong>: ранжирование Uzum ставит выше ограничители, уплотнители, фурнитуру и посторонние клапаны. Сигнал продаж настолько слаб, что товар не виден даже там, где должен доминировать.</p></div></div><div class="find"><div class="fn">03</div><div><div class="ft">Дефект product-market fit</div><p>Отзывы бьют в суть: «вообще воздух не проходит, пустая трата денег», «не работает», «для результата нужна принудительная вытяжка». Пассивный клапан работает только при рабочей вытяжной тяге — покупатель ждёт активного притока и получает возврат и 1 звезду. Это убивает карточку через рейтинг.</p></div></div><div class="find"><div class="fn">04</div><div><div class="ft">Задачу забрал дешёвый субститут</div><p>«Свежий воздух / проветривание» на Uzum закрывают <strong>оконные ограничители 28–42K сум с 78–188 отзывами</strong> — в 4–10× популярнее клапана. Плюс уплотнители (176 отзывов) и москитные сетки (637+). Покупатель голосует за простое и дешёвое.</p></div></div><div class="find"><div class="fn">05</div><div><div class="ft">Деньги в «Вентиляции» — в другом товаре</div><p>Выручку категории тянут <strong>активные вытяжные и канальные вентиляторы 99K–4,5M сум</strong> (Airox, Kalvent, ERA, TESS, кухонные вытяжки Ferre/Vesta с 800+ отзывами). Это другой товар, другая закупка и другой бизнес, чем пассивный клапан.</p></div></div></div></section>
+<section><h2>Юнит-экономика · на 1 единицу · оценка</h2>
+    <h3>Экономика единицы — не проблема; проблема в том, что продать нечего</h3>
+    <p>Слева — комплект как у аналога (2 шт, ASP 150 000, landed ≈ 45 000 при импорте ABS-пластика). Справа — гипотетический одиночный клапан за 90 000. Обе — при ДРР 25% (высокий: в нулевом ранжировании карточку надо «толкать» рекламой). Допущения landed / комиссия / логистика — ориентировочные, уточняются в кабинете селлера.</p>
+    <div class="tw"><table class="pl"><thead><tr><th>Статья</th><th class="n">Клапан 2 шт · 150K</th><th class="n">Одиночный · 90K</th></tr></thead><tbody><tr><td>Цена продажи (ASP)</td><td class="n">150 000</td><td class="n">90 000</td></tr><tr><td>Себестоимость landed</td><td class="n">-45 000</td><td class="n">-25 000</td></tr><tr><td>Комиссия Uzum</td><td class="n">-22 500</td><td class="n">-13 500</td></tr><tr><td>Логистика Uzum</td><td class="n">-8 000</td><td class="n">-8 000</td></tr><tr><td>Упаковка + хранение</td><td class="n">-2 000</td><td class="n">-2 000</td></tr><tr><td>Вывод + резерв возврата</td><td class="n">-2 700</td><td class="n">-2 100</td></tr><tr><td>Реклама (ДРР)</td><td class="n">-37 500</td><td class="n">-22 500</td></tr><tr><td><strong>Чистая прибыль / ед.</strong></td><td class="n pos">32 300 <span class="pct">21,5%</span></td><td class="n">16 900 <span class="pct">18,8%</span></td></tr><tr><td>ROI на закупку</td><td class="n pos">71,8%</td><td class="n">67,6%</td></tr><tr><td>Порог безубыт. ДРР</td><td class="n">46,5%</td><td class="n">43,8%</td></tr></tbody></table></div>
+    <p style="margin-top:14px">Даже при высоком ДРР комплект 150K даёт на бумаге <strong>≈ 32 300 сум (21,5% маржи)</strong> — чек не низкий, фикс-сборы впитываются. <strong>Но это не спасает нишу:</strong> при 4–9 продажах в месяц на весь сегмент абсолютная прибыль ничтожна, а возвраты по PMF (заложены 15%) убивают рейтинг карточки быстрее, чем окупается реклама. Экономика здесь — не ограничение; ограничение — ёмкость и доверие к товару.</p>
+    <h3 style="margin-top:30px">Калькулятор — покрутите допущения</h3>
+    <div class="calc"><div class="calc-grid">
+      <div class="inputs">
+        <div class="field"><label for="asp">Цена продажи (ASP)</label><div><input id="asp" class="num" type="number" value="150000"><span class="unit"> сум</span></div></div>
+        <div class="field"><label for="land">Себестоимость landed</label><div><input id="land" class="num" type="number" value="45000"><span class="unit"> сум</span></div></div>
+        <div class="field"><label for="comm">Комиссия Uzum</label><div><input id="comm" class="num" type="number" value="15"><span class="unit"> %</span></div></div>
+        <div class="field"><label for="logi">Логистика Uzum</label><div><input id="logi" class="num" type="number" value="8000"><span class="unit"> сум</span></div></div>
+        <div class="field"><label for="drr">ДРР (реклама)</label><div><input id="drr" class="num" type="number" value="25"><span class="unit"> %</span></div></div>
+      </div>
+      <div class="outs">
+        <div class="out hero"><span class="ol">Чистая прибыль / ед.</span><span class="ov" id="o_net">—</span></div>
+        <div class="out"><span class="ol">Чистая маржа</span><span class="ov" id="o_mar">—</span></div>
+        <div class="out"><span class="ol">ROI на закупку</span><span class="ov" id="o_roi">—</span></div>
+        <div class="out"><span class="ol">Порог безубыт. ДРР</span><span class="ov" id="o_be">—</span></div>
+      </div>
+    </div>
+    <p class="calc-note">Фиксировано: упаковка 1 500 + хранение 500 + вывод 1% от ASP + резерв возврата 15% × 8 000 сум. Прибыль в $ — по курсу 12 000. Зелёный ≥ 20% маржи · жёлтый 10–20% · красный &lt; 10%.</p>
+    </div>
+    <h3 style="margin-top:30px">Чувствительность маржи · ASP 150 000</h3>
+    <p>Ключевой риск — не landed, а ДРР: старт с нулевого ранжирования вынуждает высокую рекламу. Ячейки — чистая маржа при разных landed × ДРР.</p>
+    <div class="tw"><table class="heat"><thead><tr><th>landed ↓ / ДРР →</th><th class="n">15%</th><th class="n">25%</th><th class="n">35%</th><th class="n">45%</th></tr></thead><tbody><tr><td>35 000</td><td class="c hg">38,2</td><td class="c hg">28,2</td><td class="c ha">18,2</td><td class="c hr">8,2</td></tr><tr><td>45 000 <span class="pct">база</span></td><td class="c hg">31,5</td><td class="c hg">21,5</td><td class="c ha">11,5</td><td class="c hr">1,5</td></tr><tr><td>55 000</td><td class="c hg">24,9</td><td class="c ha">14,9</td><td class="c hr">4,9</td><td class="c hr">-5,1</td></tr><tr><td>65 000</td><td class="c ha">18,2</td><td class="c hr">8,2</td><td class="c hr">-1,8</td><td class="c hr">-11,8</td></tr></tbody></table></div>
+    <div class="legend"><span><i style="background:var(--good)"></i> ≥ 20% — здоровая</span><span><i style="background:var(--warn)"></i> 10–20% — терпимо</span><span><i style="background:var(--bad)"></i> &lt; 10% — не заходить</span></div>
+    <p style="margin-top:14px;font-size:13px;color:var(--faint)">Вывод: пока ДРР ≤ 25% маржа зелёная почти при любом landed — но в нано-нише с нулевым ранжированием ДРР реально уезжает к 35–45%, а там маржа краснеет. И даже зелёная ячейка бессмысленна при 4–9 продажах в месяц.</p>
+  </section>
+<section><h2>Куда смотреть вместо клапана · вариант 2</h2>
+    <h3>Если тема «окна / воздух» интересна — заходить в смежную живую нишу</h3>
+    <p><strong>Вытяжные и канальные вентиляторы.</strong> Живой лидер — осевой вентилятор в ванную <strong>99 000 сум, 4.9 (183 отзыва)</strong>; спред SKU 65–350K и промышленный хвост до 4,5M сум. Бренды Airox, Kalvent, ERA, TESS (импорт, преимущественно Турция/Китай). Высокий чек снимает капкан фикс-сборов, но это электроника: добавляются возвраты, гарантия и брендовая конкуренция. Разумная точка входа — <strong>accessible-премиум 150–300K</strong> с отстройкой «тихий + таймер / датчик влажности» и серией карточек. <strong>Это единственный кандидат на полноценный прогон методологии ZoomSelling.</strong></p>
+    <div class="call"><div class="ct">Низкочековый субститут — с оговоркой</div><p style="margin:0;color:var(--muted);font-size:14.5px"><strong>Оконные ограничители проветривания.</strong> Спрос живой (лидер 188 отзывов), но чек <strong>39K сум (≈ $3,25) — классический капкан фикс-сборов Uzum</strong> (≈38% цены), рой почти одинаковых клонов. Абсолютная маржа с единицы мизерная. Как основную ставку — не рекомендую; максимум как дешёвый трафик-магнит в связке с другим товаром.</p></div>
+    <p style="margin-top:16px">Рекомендация: приточный клапан закрыть как no-go; при интересе к теме — прогнать <strong>вытяжные / канальные вентиляторы</strong> через полную методологию ZoomSelling (8 срезов) и собрать по ним отдельную заметку с реальными $-цифрами.</p>
+  </section>
+<section><h2>К подтверждению в ZoomSelling</h2>
+    <p>Разбор — витринного уровня (реальные цена, отзыв, заказ с uzum.uz). Для вердикта «не заходить» этого достаточно: нано-ёмкость и негативные отзывы однозначны. Но следующие срезы даёт только интерактивная сессия ZoomSelling (Looker + плагин, API нет) — их снимаем вместе, если решаем формализовать или проверять пивот:</p>
+    <ul><li>Абсолютная ёмкость ниши в $ и число активных продавцов/карточек (стр. «Ниши»)</li><li>Помесячная динамика и сезонность — есть ли вообще растущий тренд (пресеты периода)</li><li>Доли продавцов и природа юрлиц (ИП-импорт vs MCHJ-производство) — стр. «Селлеры»</li><li>Момент лидера по окнам 30/60 дней и возраст карточки — плагин на карточке</li><li>SEO-ключи uz vs ru по «вентилятор / shamollatish / klapan» и открытость полосы</li></ul>
+  </section>
+<section><h2>Источники</h2>
+    <div class="srclist"><div class="srcrow"><div class="sl">Товар-первоисточник (Wildberries.uz)<small>«Приточный клапан оконный NovaVent MAX 2 шт» · nmId 269923912 (делистнут на UZ)</small></div><a href="https://www.wildberries.uz/catalog/269923912/detail.aspx?targetUrl=MI">открыть ↗</a></div><div class="srcrow"><div class="sl">Прямой аналог на Uzum (цена, отзывы, продавец)<small>Вентиляционный приточный клапан для окон ПВХ — LAYM · prod_id 791272</small></div><a href="https://uzum.uz/ru/product/ventilyacionnyj-pritochnyj-klapan-791272?skuId=1916464">открыть ↗</a></div><div class="srcrow"><div class="sl">Витрина: приточные клапаны на Uzum<small>поиск «приточный клапан» — ноль клапанов в топе, субституты доминируют</small></div><a href="https://uzum.uz/ru/search?query=%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BB%D0%B0%D0%BF%D0%B0%D0%BD">открыть ↗</a></div><div class="srcrow"><div class="sl">Смежная живая ниша (пивот): вытяжные вентиляторы<small>поиск «вытяжной вентилятор» — лидер 183 отзыва @ 99K</small></div><a href="https://uzum.uz/ru/search?query=%D0%B2%D1%8B%D1%82%D1%8F%D0%B6%D0%BD%D0%BE%D0%B9%20%D0%B2%D0%B5%D0%BD%D1%82%D0%B8%D0%BB%D1%8F%D1%82%D0%BE%D1%80">открыть ↗</a></div><div class="srcrow"><div class="sl">ZoomSelling → Ниши (для подтверждения ёмкости)<small>отчёт 245a870c · стр. Ниши · фильтр Строительство/Вентиляция</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_0g5cwzsdfd">открыть ↗</a></div><div class="srcrow"><div class="sl">ZoomSelling → Селлеры (доли продавцов)<small>отчёт 245a870c · стр. Селлеры</small></div><a href="https://datastudio.google.com/u/0/reporting/245a870c-f547-473b-9da0-2e522f42fe54/page/p_usw9zoa0cd">открыть ↗</a></div></div>
+    <p class="foot">Снимок витрины Uzum — 12.07.2026. Данные витрины (цена, рейтинг, число отзывов, бейдж заказов) — реальные. Оценка ёмкости в $ — прикидка по числу отзывов/заказов единственного живого листинга, НЕ агрегат ZoomSelling. Юнит-экономика — оценка: комиссия (12–18%), логистика (по габариту), landed (импорт ABS) и резерв возврата ориентировочны, уточняются в кабинете селлера. Ссылки ZoomSelling открываются под Google-аккаунтом Seller+ Кости. Курс ≈ 12 000 сум/$1 — перепроверить на дату.</p>
+  </section>
+<section style="border-bottom:none;padding-bottom:8px"><h2>Сборка · модель · статус</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:22px">
+      <div class="call" style="margin-top:0"><div class="ct">Собрано агентной системой</div><p style="margin:0;font-family:var(--mono);font-size:14px;color:var(--ink)">Constantin_Uzum_Klapan_витрина_v1</p></div>
+      <div class="call" style="margin-top:0"><div class="ct">Модель</div><p style="margin:0;font-family:var(--mono);font-size:14px;color:var(--ink)">Opus 4.8</p></div>
+    </div>
+    <div class="ct" style="margin-bottom:12px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)">Открытые вопросы — на утверждение</div>
+    <div style="display:flex;flex-direction:column;gap:11px"><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Подтвердить вердикт «не заходить» по приточному клапану</span></div><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Решить, интересен ли пивот в вытяжные вентиляторы (полный прогон ZoomSelling)</span></div><div style="display:flex;align-items:center;gap:12px"><span style="width:17px;height:17px;border:1.5px solid var(--faint);border-radius:4px;flex:0 0 auto"></span><span style="font-size:15px;color:var(--ink)">Если да — снять 8 срезов ZoomSelling в интерактивной сессии</span></div></div>
+  </section>
+</div></div>
+<script>
+(function(){
+  var ids=["asp","land","comm","logi","drr"];
+  function fmt(n){return Math.round(n).toLocaleString("ru-RU").replace(/,/g," ");}
+  function col(el,m){el.style.color = m>=20?"var(--good)":m>=10?"var(--warn)":"var(--bad)";}
+  function calc(){
+    var ASP=+document.getElementById("asp").value||0;
+    var L=+document.getElementById("land").value||0;
+    var comm=(+document.getElementById("comm").value||0)/100;
+    var logi=+document.getElementById("logi").value||0;
+    var drr=(+document.getElementById("drr").value||0)/100;
+    var pack=1500, stor=500, wd=ASP*0.01, ret=0.15*8000;
+    var costsNoAds = L + ASP*comm + logi + pack + stor + wd + ret;
+    var beforeAds = ASP - costsNoAds;
+    var net = beforeAds - ASP*drr;
+    var margin = ASP>0 ? net/ASP*100 : 0;
+    var roi = L>0 ? net/L*100 : 0;
+    var beDrr = ASP>0 ? beforeAds/ASP*100 : 0;
+    var usd = net/12000;
+    var netEl=document.getElementById("o_net"), marEl=document.getElementById("o_mar");
+    netEl.textContent = fmt(net)+" сум  ($"+usd.toFixed(2)+")";
+    marEl.textContent = margin.toFixed(1)+"%";
+    document.getElementById("o_roi").textContent = roi.toFixed(1)+"%";
+    document.getElementById("o_be").textContent = beDrr.toFixed(1)+"%";
+    col(netEl,margin); col(marEl,margin);
+  }
+  ids.forEach(function(id){var e=document.getElementById(id); if(e){e.addEventListener("input",calc);}});
+  calc();
+})();
+</script>
+</body></html>
